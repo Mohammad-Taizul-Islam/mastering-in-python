@@ -15,6 +15,7 @@ while guessCounter < chances :
     
     if guess == num :
         print(f"Correct! The number is {num}. You guessed it in {guessCounter} attempts.")
+        break
     elif guessCounter >=chances and guess != num :
         print(f"Sorry ! The number was {num}. Better luck next time.")
     elif guess > num :
